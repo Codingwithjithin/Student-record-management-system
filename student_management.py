@@ -1,7 +1,7 @@
 def add_student(students):
     roll = input("Enter roll number: ").strip()
     if roll in students:
-        print("Error: Roll number already exists.")
+        print("ERROR : Roll number already exists.")
         return
     name = input("Enter student name: ").strip()
     if not name:
