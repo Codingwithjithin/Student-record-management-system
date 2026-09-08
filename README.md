@@ -10,6 +10,3 @@ A simple Python project to manage student records using dictionaries.
 
 ## Technologies
 - Python
-
-## Author
-Jithin George
